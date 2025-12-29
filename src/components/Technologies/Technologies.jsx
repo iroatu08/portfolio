@@ -28,19 +28,7 @@ const Technologies = () => (
     <SectionTitle>Technologies</SectionTitle>
 
     <SectionText>
-      {/* I am a skilled and experienced software developer with a focus on
-      front-end web development. My expertise includes technologies such as
-      HTML5, CSS3, Bootstrap, Tailwind, Javascript, and Wordpress. I also have
-      experience in back-end technologies like Python, Postgresql, and Node Js.
-      My passion is to create user-friendly, accessible, and visually pleasing
-      websites and web applications. */}
-      I possess a strong command of HTML5, CSS3, Bootstrap, Tailwind,
-      Javascript, and Wordpress, enabling me to create visually appealing
-      websites and web applications that prioritize user-friendliness and
-      accessibility. In addition, I am proficient in back-end technologies such
-      as Python, Postgresql, and Node.js. My passion lies in crafting
-      exceptional digital experiences that resonate with users and deliver
-      impactful results.
+      Specialized in React, TypeScript, Next.js, and modern frontend architecture, with a strong focus on performance, accessibility, and clean UI engineering. Experienced in building scalable, high-performance web and mobile applications used by thousands of users.
     </SectionText>
     <List>
       <ListItem>
@@ -49,7 +37,7 @@ const Technologies = () => (
           <ListTitle>Front-End</ListTitle>
           <ListParagraph>
             Experience with <br />
-            Html, Css, React.js, Bootstrap, FramerMotion, Vue.js Tailwind.css
+            JavaScript (ES6+), TypeScript, React, Next.js, React Native, Expo, HTML5, CSS3, Tailwind CSS, Styled Components, CSS Modules
           </ListParagraph>
         </ListContainer>
       </ListItem>
@@ -57,11 +45,10 @@ const Technologies = () => (
       <ListItem>
         <DiFirebase size="3rem" />
         <ListContainer>
-          <ListTitle>Back-End</ListTitle>
+          <ListTitle>State Management & APIs</ListTitle>
           <ListParagraph>
             Experience with <br />
-            Node.js, Python Flask, <br />
-            PostgreSQL, MySQL, Firebase, MongoDb
+            Redux Toolkit, Zustand, React Query, REST APIs, WebSockets, Axios, Fetch, Firebase
           </ListParagraph>
         </ListContainer>
       </ListItem>
@@ -69,10 +56,10 @@ const Technologies = () => (
       <ListItem>
         <DiZend size="3rem" />
         <ListContainer>
-          <ListTitle>UI/UX</ListTitle>
+          <ListTitle>Performance & Optimization</ListTitle>
           <ListParagraph>
             Experience with <br />
-            tools like figma, Photoshop
+            Code splitting, Memoization, Lazy Loading, Lighthouse optimization, Bundle analysis
           </ListParagraph>
         </ListContainer>
       </ListItem>
@@ -80,10 +67,10 @@ const Technologies = () => (
       <ListItem>
         <DiWordpress size="3rem" />
         <ListContainer>
-          <ListTitle>CMS</ListTitle>
+          <ListTitle>Testing & Quality</ListTitle>
           <ListParagraph>
             Experience with <br />
-            Wordpress and Shopify
+            Jest, React Testing Library, Accessibility (WCAG 2.1), Responsive design
           </ListParagraph>
         </ListContainer>
       </ListItem>
@@ -91,10 +78,10 @@ const Technologies = () => (
       <ListItem>
         <DiResponsive size="3rem" />
         <ListContainer>
-          <ListTitle>QA/Testing</ListTitle>
+          <ListTitle>DevOps & Deployment</ListTitle>
           <ListParagraph>
             Experience with <br />
-            Postman, Responsively, Jest, GTmetrix.
+            Git, GitHub, CI/CD, Vercel, Netlify, Agile/Scrum
           </ListParagraph>
         </ListContainer>
       </ListItem>
@@ -102,10 +89,10 @@ const Technologies = () => (
       <ListItem>
         <DiGit size="3rem" />
         <ListContainer>
-          <ListTitle>Team Collaboration</ListTitle>
+          <ListTitle>Mobile Development</ListTitle>
           <ListParagraph>
             Experience with <br />
-            Microsoft Teams, Slack, Github, Gitlab, GoogleMeet, Zoom
+            React Native, Expo, Cross-platform development, Push notifications, Real-time features
           </ListParagraph>
         </ListContainer>
       </ListItem>

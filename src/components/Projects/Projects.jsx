@@ -19,7 +19,7 @@ import {
   SectionTitle,
 } from "../../styles/GlobalComponents";
 import { projects } from "../../constants/constants";
-import Pagination from "../../constants/pagination";
+import Pagination from "../../hooks/pagination.jsx";
 
 
 

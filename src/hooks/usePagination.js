@@ -1,5 +1,7 @@
 import { useMemo, useEffect } from 'react';
 
+export const DOTS = '...';
+
 export const usePagination = ({
     totalCount,
     pageSize,

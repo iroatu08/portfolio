@@ -1,6 +1,7 @@
 import React from 'react';
 import classnames from 'classnames';
-import { usePagination, DOTS } from '../hooks/usePagination';
+import { usePagination, DOTS } from './usePagination';
+import './pagination.scss';
 
 const Pagination = props => {
   const {
@@ -50,7 +51,7 @@ const Pagination = props => {
          
         // If the pageItem is a DOT, render the DOTS unicode character
         if (pageNumber === DOTS) {
-          return <li className="pagination-item dots">&#8230;</li>;
+          return <li key="dots" className="pagination-item dots">&#8230;</li>;
         }
 		
         // Render our Page Pills

@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import React from 'react';
 import { AiFillGithub, AiFillInstagram, AiFillLinkedin } from 'react-icons/ai';
 import { DiCssdeck } from 'react-icons/di';
@@ -8,28 +7,20 @@ import { Container, Div1, Div2, Div3, NavLink, SocialIcons, Span } from './Heade
 const Header = () =>  (
 <Container>
   <Div1>
-    <Link href="/">
-      <a style={{display: 'flex', alignItems: 'center', color: 'white', }}>
-        <DiCssdeck size={'3rem'}/><Span>Portfolio</Span>
-      </a>
-    </Link>
+    <a href="/" style={{display: 'flex', alignItems: 'center', color: 'white', }}>
+      <DiCssdeck size={'3rem'}/><Span>Aishat Oladejo</Span>
+    </a>
   </Div1>
 
   <Div2>
     <li>
-      <Link href="#projects">
-        <NavLink>Projects</NavLink>
-      </Link>
+      <NavLink href="#projects">Projects</NavLink>
     </li>
     <li>
-      <Link href="#tech">
-        <NavLink>Technologies</NavLink>
-      </Link>
+      <NavLink href="#tech">Technologies</NavLink>
     </li>
     <li>
-      <Link href="#about">
-        <NavLink>About</NavLink>
-      </Link>
+      <NavLink href="#about">About</NavLink>
     </li>
   </Div2>
 

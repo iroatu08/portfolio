@@ -61,12 +61,9 @@ const Timeline = () => {
 
   return (
     <Section id="about">
-      <SectionTitle>About Me</SectionTitle>
+      <SectionTitle>Experience</SectionTitle>
       <SectionText>
-        I'm dedicated to constantly expanding my skills and staying updated
-        with the latest web development technologies and trends. In my free
-        time, I enjoy experimenting with new tech and personal projects, as well
-        as playing video games for relaxation and inspiration.
+        Proven ability to collaborate with product, design, and backend teams to deliver production-ready features in fast-paced environments. Actively seeking competitive frontend roles with U.S.-based tech companies.
       </SectionText>
 
       {/* <CarouselContainer ref={carouselRef} onScroll={handleScroll}>
