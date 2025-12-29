@@ -4,26 +4,23 @@ import { Section, SectionTitle } from '../../styles/GlobalComponents';
 import { Box, Boxes, BoxNum, BoxText, BoxPara, BoxLink } from './AcomplishmentsStyles';
 
 const data = [
-  { 
-    year: 2021, 
-    text: 'Georgia Institute of Technology', 
-    desc: 'Bachelor of Science in Computer Science',
-    link: '',
-    linkText: ''
-  },
+  { year: 2018, text: 'New Horizons Nigeria', desc:'Diploma in web development', },
+  { year: 2022, text: 'Udacity Nano Degree', desc:'Fullstack Web Developer', link: 'https://confirm.udacity.com/ZE32NGCG', linkText:'View Certificate' },
 ];
 
 
 const Acomplishments = () => (
  <Section>
-  <SectionTitle>Education</SectionTitle>
+  <SectionTitle>Personal Acchievements</SectionTitle>
   <Boxes>
     {data.map((card, index) => (
       <Box key={index}>
         <BoxNum>{card.year}</BoxNum>
         <BoxText>{card.text}</BoxText>
         <BoxPara>{card.desc}</BoxPara>
-        {card.link && <BoxLink href={card.link}>{card.linkText}</BoxLink>}
+        <BoxLink  href={card.link}>{card.linkText}</BoxLink>
+
+
       </Box>
     ))}
   </Boxes>

@@ -13,16 +13,21 @@ const Hero = () => (
   <Section row nopadding>
     <LeftSection>
       <SectionTitle main center>
-        Hi, I'm <br />
-        Aishat Oladejo <SectionSpan>💼</SectionSpan>
+        Welcome to <br />
+        My Personal Portfolio <SectionSpan>💼</SectionSpan>
       </SectionTitle>
 
       <SectionText>
-        Frontend Web Engineer with 5+ years of experience building scalable, high-performance web and mobile applications used by thousands of users. Specialized in React, TypeScript, Next.js, and modern frontend architecture, with a strong focus on performance, accessibility, and clean UI engineering.
+        {/* I am a dedicated professional, who values open communication and
+        teamwork. I am confident in my ability to contribute to any project and
+        am excited to take on new challenges. */}
+        Experienced frontend engineer skilled in creating seamless user
+        experiences, transforming designs into code, and collaborating
+        effectively with cross-functional teams. Passionate about innovation, and Ready to contribute expertise and drive impactful results.
       </SectionText>
 
-      <Button onClick={() => (window.location = "mailto:liyahaishat@yahoo.com")}>
-        Get In Touch{" "} 😎
+      <Button onClick={() => (window.location = "mailto:iroatu7@gmail.com")}>
+        Send a mail{" "} 😎
       </Button>
     </LeftSection>
   </Section>

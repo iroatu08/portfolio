@@ -8,7 +8,7 @@ const Header = () =>  (
 <Container>
   <Div1>
     <a href="/" style={{display: 'flex', alignItems: 'center', color: 'white', }}>
-      <DiCssdeck size={'3rem'}/><Span>Aishat Oladejo</Span>
+      <DiCssdeck size={'3rem'}/><Span>Portfolio</Span>
     </a>
   </Div1>
 

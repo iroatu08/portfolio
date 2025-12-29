@@ -20,12 +20,12 @@ const Footer = () => {
     <LinkList>
     <LinkColumn>
     <LinkTitle>Call</LinkTitle>
-    <LinkItem href="tel:+1-205-809-0020">+1-205-809-0020</LinkItem>
+    <LinkItem href="tel:+2348125171050">+2348125171050</LinkItem>
     </LinkColumn>
 
     <LinkColumn>
     <LinkTitle>Email</LinkTitle>
-    <LinkItem href="mailto:liyahaishat@yahoo.com">liyahaishat@yahoo.com
+    <LinkItem href="mailto:iroatu7@gmail.com">iroatu7@gmail.com
     </LinkItem>
     </LinkColumn>
     </LinkList>
